@@ -10,6 +10,7 @@ htmlcov/
 # Node
 node_modules/
 frontend/dist/
+*.tsbuildinfo
 *.local
 
 # IDE / OS
