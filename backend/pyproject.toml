@@ -1,0 +1,10 @@
+[project]
+name = "eco-emerge-backend"
+version = "0.1.0"
+description = "Deterministic multi-agent ecosystem emergence simulation engine"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
